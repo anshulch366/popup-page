@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Contact Us</h2>
+
+        <form>
+            <input type="text" placeholder="Enter Your Name" required>
+
+            <input type="tel" placeholder="Enter Your Number" required>
+
+            <input type="email" placeholder="Enter Your Email" required>
+
+            <textarea placeholder="Write Your Message" rows="4" required></textarea>
+
+            <button type="button" onclick="ShowMessage()">Send Message</button>
+
+            <!-- Popup Message -->
+            <div id="Message" class="message">
+
+                <span class="close" onclick="HideMessage()">&times;</span>
+
+                <h3>Alert!</h3>
+                <p>Our team will reach you as soon as possible.</p>
+
+            </div>
+
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
